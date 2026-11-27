@@ -22,6 +22,7 @@ This is the public operator documentation. The [complete manual](https://github.
 | [Privacy](Privacy) | Local storage and external requests |
 | [Architecture](https://github.com/sn0ba11/corvus/blob/main/docs/ARCHITECTURE.md) | Implementation and evidence model |
 | [External integrations](https://github.com/sn0ba11/corvus/blob/main/docs/UPSTREAMS.md) | Pinned upstreams, licences and packaging |
+| [Developer Hub](Developer-Hub) | Adding collectors, testing and contributing |
 | [Adapter development](Adapter-Development) | Extending the application |
 
 For a complete walkthrough, see [first investigation](https://github.com/sn0ba11/corvus/blob/main/docs/MANUAL.md#4-first-investigation-walkthrough-username-to-report). To report a security issue, follow [SECURITY.md](https://github.com/sn0ba11/corvus/blob/main/SECURITY.md).

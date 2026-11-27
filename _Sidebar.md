@@ -27,4 +27,15 @@
 - [Architecture](https://github.com/sn0ba11/corvus/blob/main/docs/ARCHITECTURE.md)
 - [External integrations](https://github.com/sn0ba11/corvus/blob/main/docs/UPSTREAMS.md)
 
+**Developers**
+
+- [Developer Hub](Developer-Hub)
+- [Quick start](Developer-Quick-Start)
+- [First collector](First-Collector)
+- [Adapter API](Adapter-API)
+- [Collector integration](Collector-Integration)
+- [Testing](Collector-Testing)
+- [Frontend development](Frontend-Development)
+- [Security and contributing](Developer-Security)
+
 [Downloads](https://github.com/sn0ba11/corvus/releases)
